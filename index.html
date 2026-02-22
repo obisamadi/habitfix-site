@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Fix - Zodiac-Powered Habit Tracker</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 600px;
+            text-align: center;
+        }
+        .logo {
+            font-size: 72px;
+            margin-bottom: 16px;
+        }
+        h1 {
+            font-size: 2.5em;
+            font-weight: 800;
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, #e94560, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .subtitle {
+            font-size: 1.2em;
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 40px;
+        }
+        .description {
+            font-size: 1.05em;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.85);
+            margin-bottom: 40px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 40px;
+            text-align: left;
+        }
+        .feature {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 20px;
+        }
+        .feature-icon { font-size: 28px; margin-bottom: 8px; }
+        .feature-title { font-weight: 700; margin-bottom: 4px; }
+        .feature-desc { font-size: 0.85em; color: rgba(255,255,255,0.6); }
+        .cta {
+            display: inline-block;
+            background: linear-gradient(135deg, #e94560, #ff6b6b);
+            color: #fff;
+            text-decoration: none;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1em;
+            margin-bottom: 32px;
+            transition: transform 0.2s;
+        }
+        .cta:hover { transform: scale(1.05); }
+        .legal-links {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .legal-links a {
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            margin: 0 16px;
+            font-size: 0.9em;
+        }
+        .legal-links a:hover { color: rgba(255,255,255,0.8); }
+        .contact {
+            margin-top: 16px;
+            color: rgba(255,255,255,0.4);
+            font-size: 0.85em;
+        }
+        .contact a { color: rgba(255,255,255,0.5); }
+        @media (max-width: 500px) {
+            .features { grid-template-columns: 1fr; }
+            h1 { font-size: 2em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">&#x26F0;&#xFE0F;</div>
+        <h1>Habit Fix</h1>
+        <p class="subtitle">Chinese Zodiac-Powered Habit Tracker</p>
+
+        <p class="description">
+            The only habit tracker personalized to your Chinese Zodiac sign. Build better habits,
+            climb your mountain, and unlock your potential with zodiac-powered guidance.
+        </p>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">&#x1F432;</div>
+                <div class="feature-title">Zodiac Personalization</div>
+                <div class="feature-desc">Your zodiac animal shapes colors, quotes, and daily guidance.</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">&#x1F3D4;&#xFE0F;</div>
+                <div class="feature-title">Mountain Climbing</div>
+                <div class="feature-desc">Watch your mountain grow through 9 levels as your streak builds.</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">&#x1F525;</div>
+                <div class="feature-title">Streak Tracking</div>
+                <div class="feature-desc">One swipe marks your day. Earn milestones at key streaks.</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">&#x1F4CA;</div>
+                <div class="feature-title">Smart Insights</div>
+                <div class="feature-desc">Understand your patterns with analytics and predictions.</div>
+            </div>
+        </div>
+
+        <a href="#" class="cta">Coming Soon on the App Store</a>
+
+        <div class="legal-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="support.html">Support</a>
+        </div>
+        <div class="contact">
+            <p>Contact: <a href="mailto:support@habitfix.app">support@habitfix.app</a></p>
+            <p style="margin-top: 8px;">&copy; 2025 Habit Fix. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
